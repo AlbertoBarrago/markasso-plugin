@@ -45,6 +45,10 @@ Codex plugins have no prompt for a key, so the plugin in Codex does everything e
 
 Diagrams stay on your machine until you share them. `diagram_share` uploads the diagram to markasso.it to create its link; live sessions send your edits to the room you joined.
 
+## Support Markasso
+
+Markasso and this plugin are free. If they save you time, you can support development through [GitHub Sponsors](https://github.com/sponsors/AlbertoBarrago).
+
 ## Licence
 
 MIT
